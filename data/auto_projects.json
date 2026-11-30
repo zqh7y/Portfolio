@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:32:38+00:00",
+  "generated_at": "2026-11-30T15:43:12+00:00",
   "projects": [
     {
       "id": "auto-gameassets_v3",
@@ -12,14 +12,14 @@
         "Python",
         "HTML"
       ],
-      "blurb": "Art and tools for Squished Battler, a portrait 9:16 game for Google Play: cute fruits and veggies against the black ants (and other little kitchen pests) that want to eat them; every kill leaves juice on the floor.",
+      "blurb": "Art and tools for Squished Battler, a portrait 9:16 game for Google Play: cute fruits and veggies against the ants (black ants, mixed ants and mutant ant bosses) that want to eat them; every kill leaves juice on the floor.",
       "badge": "new",
       "auto": true,
       "created_at": "2026-11-28T04:17:50Z",
       "image": "img/auto/gameassets_v3/1.webp",
       "image_fit": "cover",
       "visual": "image",
-      "pushed_at": "2026-11-29T13:05:08Z"
+      "pushed_at": "2026-11-30T04:35:42Z"
     },
     {
       "id": "auto-game_assets2",
