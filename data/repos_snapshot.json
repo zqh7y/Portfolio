@@ -1,25 +1,58 @@
 {
-  "captured_at": "2026-12-20T10:14:43+00:00",
+  "captured_at": "2026-12-21T11:59:04+00:00",
   "repos": [
     {
       "name": "MetzV3",
-      "description": "easiest way app to share your meetings plan with your friends.",
+      "description": "One sentence in, one link out: everything about your meetup in a single link. Built with Expo, Supabase and Claude API, security first.",
       "language": "TypeScript",
       "stargazers_count": 1,
       "forks_count": 0,
       "topics": [
-        "meetings",
-        "startup"
+        "ai",
+        "android",
+        "claude",
+        "expo",
+        "mobile-app",
+        "postgresql",
+        "privacy",
+        "react-native",
+        "row-level-security",
+        "security",
+        "supabase",
+        "typescript"
       ],
       "homepage": "",
       "created_at": "2026-12-17T14:47:07Z",
-      "pushed_at": "2026-12-19T23:14:10Z",
+      "pushed_at": "2026-12-21T02:08:37Z",
       "fork": false,
       "html_url": "https://github.com/zqh7y/MetzV3",
       "languages": [
         "TypeScript",
         "PLpgSQL",
         "JavaScript"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "description": "My portfolio",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [
+        "javascript",
+        "portfolio-website",
+        "web"
+      ],
+      "homepage": "",
+      "created_at": "2026-10-07T21:50:28Z",
+      "pushed_at": "2026-12-20T10:14:44Z",
+      "fork": false,
+      "html_url": "https://github.com/zqh7y/Portfolio",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "Python",
+        "HTML"
       ]
     },
     {
@@ -39,29 +72,6 @@
       "html_url": "https://github.com/zqh7y/RobloxExploits",
       "languages": [
         "Luau"
-      ]
-    },
-    {
-      "name": "Portfolio",
-      "description": "My portfolio",
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "topics": [
-        "javascript",
-        "portfolio-website",
-        "web"
-      ],
-      "homepage": "",
-      "created_at": "2026-10-07T21:50:28Z",
-      "pushed_at": "2026-12-19T10:09:31Z",
-      "fork": false,
-      "html_url": "https://github.com/zqh7y/Portfolio",
-      "languages": [
-        "JavaScript",
-        "CSS",
-        "Python",
-        "HTML"
       ]
     },
     {

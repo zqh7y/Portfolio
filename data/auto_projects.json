@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T10:14:43+00:00",
+  "generated_at": "2026-12-21T11:59:04+00:00",
   "projects": [
     {
       "id": "auto-metzv3",
-      "title": "Metz V3",
+      "title": "Metz",
       "kind": "project · typescript",
       "year": "2026",
       "repo": "https://github.com/zqh7y/MetzV3",
@@ -12,15 +12,18 @@
         "TypeScript",
         "PLpgSQL",
         "JavaScript",
-        "Meetings",
-        "Startup"
+        "Ai",
+        "Android",
+        "Claude"
       ],
-      "blurb": "A fresh start for Metz: an app for meeting people near you, in real life.",
+      "blurb": "Everything about a meetup, organised in a single link, for people meeting in real life.",
       "badge": "new",
       "auto": true,
       "created_at": "2026-12-17T14:47:07Z",
-      "visual": "code",
-      "pushed_at": "2026-12-19T23:14:10Z"
+      "image": "img/auto/metzv3/1.webp",
+      "image_fit": "cover",
+      "visual": "image",
+      "pushed_at": "2026-12-21T02:08:37Z"
     },
     {
       "id": "auto-grandearth",
