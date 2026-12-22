@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:59:04+00:00",
+  "generated_at": "2026-12-22T11:46:30+00:00",
   "projects": [
     {
       "id": "auto-metzv3",
@@ -23,7 +23,7 @@
       "image": "img/auto/metzv3/1.webp",
       "image_fit": "cover",
       "visual": "image",
-      "pushed_at": "2026-12-21T02:08:37Z"
+      "pushed_at": "2026-12-22T11:39:30Z"
     },
     {
       "id": "auto-grandearth",
