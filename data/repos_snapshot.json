@@ -1,35 +1,30 @@
 {
-  "captured_at": "2026-12-25T11:38:35+00:00",
+  "captured_at": "2026-12-26T11:05:36+00:00",
   "repos": [
     {
-      "name": "MetzV3",
-      "description": "One sentence in, one link out: everything about your meetup in a single link. Built with Expo, Supabase and Claude API, security first.",
-      "language": "TypeScript",
+      "name": "mobile-ai-agent",
+      "description": "Android software that records a phone task once and then repeats it automatically, on demand or on a schedule.",
+      "language": "Kotlin",
       "stargazers_count": 1,
       "forks_count": 0,
       "topics": [
-        "ai",
+        "accessibility-service",
         "android",
-        "claude",
-        "expo",
-        "mobile-app",
-        "postgresql",
-        "privacy",
-        "react-native",
-        "row-level-security",
-        "security",
-        "supabase",
-        "typescript"
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "record-and-replay",
+        "scheduler",
+        "task-automation"
       ],
       "homepage": "",
-      "created_at": "2026-12-17T14:47:07Z",
-      "pushed_at": "2026-12-25T00:19:21Z",
+      "created_at": "2026-12-25T15:59:05Z",
+      "pushed_at": "2026-12-26T10:58:02Z",
       "fork": false,
-      "html_url": "https://github.com/zqh7y/MetzV3",
+      "html_url": "https://github.com/zqh7y/mobile-ai-agent",
       "languages": [
-        "TypeScript",
-        "PLpgSQL",
-        "JavaScript"
+        "Kotlin",
+        "Python"
       ]
     },
     {
@@ -45,7 +40,7 @@
       ],
       "homepage": "",
       "created_at": "2026-10-07T21:50:28Z",
-      "pushed_at": "2026-12-24T11:41:15Z",
+      "pushed_at": "2026-12-25T11:38:36Z",
       "fork": false,
       "html_url": "https://github.com/zqh7y/Portfolio",
       "languages": [
@@ -486,22 +481,6 @@
       "languages": [
         "SCSS",
         "HTML",
-        "JavaScript"
-      ]
-    },
-    {
-      "name": "MeetingsApp",
-      "description": "Meetings app file",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "topics": [],
-      "homepage": null,
-      "created_at": "2023-05-22T19:10:02Z",
-      "pushed_at": "2026-10-09T19:20:40Z",
-      "fork": false,
-      "html_url": "https://github.com/zqh7y/MeetingsApp",
-      "languages": [
         "JavaScript"
       ]
     },

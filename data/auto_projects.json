@@ -1,29 +1,31 @@
 {
-  "generated_at": "2026-12-25T11:38:35+00:00",
+  "generated_at": "2026-12-26T11:05:36+00:00",
   "projects": [
     {
-      "id": "auto-metzv3",
-      "title": "Metz",
-      "kind": "project · typescript",
+      "id": "auto-mobile-ai-agent",
+      "title": "Show Once",
+      "kind": "project · kotlin",
       "year": "2026",
-      "repo": "https://github.com/zqh7y/MetzV3",
-      "tint": "#3178c6",
+      "repo": "https://github.com/zqh7y/mobile-ai-agent",
+      "tint": "#ff8a3d",
       "stack": [
-        "TypeScript",
-        "PLpgSQL",
-        "JavaScript",
-        "Ai",
+        "Kotlin",
+        "Python",
+        "Accessibility Service",
         "Android",
-        "Claude"
+        "Automation"
       ],
-      "blurb": "Everything about a meetup, organised in a single link, for people meeting in real life.",
+      "blurb": "An Android app that learns a small task by watching you do it once. After that it does the task for you.",
       "badge": "new",
       "auto": true,
-      "created_at": "2026-12-17T14:47:07Z",
-      "image": "img/auto/metzv3/1.webp",
-      "image_fit": "cover",
-      "visual": "image",
-      "pushed_at": "2026-12-25T00:19:21Z"
+      "created_at": "2026-12-25T15:59:05Z",
+      "screens": [
+        "img/auto/mobile-ai-agent/1.webp",
+        "img/auto/mobile-ai-agent/2.webp",
+        "img/auto/mobile-ai-agent/3.webp"
+      ],
+      "visual": "screens",
+      "pushed_at": "2026-12-26T10:58:02Z"
     },
     {
       "id": "auto-grandearth",
