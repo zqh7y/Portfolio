@@ -1,5 +1,5 @@
 {
-  "captured_at": "2027-01-01T12:56:52+00:00",
+  "captured_at": "2027-01-02T11:36:59+00:00",
   "repos": [
     {
       "name": "mobile-ai-agent",
@@ -19,12 +19,35 @@
       ],
       "homepage": "",
       "created_at": "2026-12-25T15:59:05Z",
-      "pushed_at": "2027-01-01T11:37:59Z",
+      "pushed_at": "2027-01-02T10:19:17Z",
       "fork": false,
       "html_url": "https://github.com/zqh7y/mobile-ai-agent",
       "languages": [
         "Kotlin",
         "Python"
+      ]
+    },
+    {
+      "name": "Portfolio",
+      "description": "My portfolio",
+      "language": "JavaScript",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "topics": [
+        "javascript",
+        "portfolio-website",
+        "web"
+      ],
+      "homepage": "",
+      "created_at": "2026-10-07T21:50:28Z",
+      "pushed_at": "2027-01-01T12:56:54Z",
+      "fork": false,
+      "html_url": "https://github.com/zqh7y/Portfolio",
+      "languages": [
+        "JavaScript",
+        "CSS",
+        "Python",
+        "HTML"
       ]
     },
     {
@@ -47,29 +70,6 @@
       ]
     },
     {
-      "name": "Portfolio",
-      "description": "My portfolio",
-      "language": "JavaScript",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "topics": [
-        "javascript",
-        "portfolio-website",
-        "web"
-      ],
-      "homepage": "",
-      "created_at": "2026-10-07T21:50:28Z",
-      "pushed_at": "2026-12-31T12:29:02Z",
-      "fork": false,
-      "html_url": "https://github.com/zqh7y/Portfolio",
-      "languages": [
-        "JavaScript",
-        "CSS",
-        "Python",
-        "HTML"
-      ]
-    },
-    {
       "name": "GrandEarth",
       "description": null,
       "language": "HTML",
@@ -89,7 +89,7 @@
     },
     {
       "name": "KickIt",
-      "description": "Football simple game in TypeScript!",
+      "description": "Football simple game in TypeScript!- Google Play finished game",
       "language": "TypeScript",
       "stargazers_count": 0,
       "forks_count": 0,
